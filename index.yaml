@@ -2,8 +2,32 @@ apiVersion: v1
 entries:
   pg-bolt-cluster:
   - apiVersion: v2
+    appVersion: 0.2.2
+    created: "2026-12-05T19:01:35.702943344Z"
+    description: PostgreSQL cluster with pg_bolt GPU-accelerated analytical SQL extension
+      (Standalone or CloudNativePG)
+    digest: 1d7be1045717d522416beebcd9fad2563091a530d825f4f1e0c288c00e8f711b
+    home: https://github.com/craton-co/pg-bolt
+    keywords:
+    - postgresql
+    - gpu
+    - cuda
+    - pg_bolt
+    - cloudnativepg
+    - analytics
+    maintainers:
+    - email: opensource@craton.com.ar
+      name: Craton Software Company
+    name: pg-bolt-cluster
+    sources:
+    - https://github.com/craton-co/pg-bolt
+    type: application
+    urls:
+    - https://charts.craton.com.ar/pg-bolt-cluster-0.2.2.tgz
+    version: 0.2.2
+  - apiVersion: v2
     appVersion: 0.2.0
-    created: "2026-11-29T15:34:17.061041401Z"
+    created: "2026-12-05T19:01:35.702244675Z"
     description: PostgreSQL cluster with pg_bolt GPU-accelerated analytical SQL extension
       (Standalone or CloudNativePG)
     digest: f38669c7764960022270698b1c4d7bb5391ad4533a79b62c65d4dfb7ae997d1f
@@ -25,4 +49,4 @@ entries:
     urls:
     - https://charts.craton.com.ar/pg-bolt-cluster-0.2.0.tgz
     version: 0.2.0
-generated: "2026-11-29T15:34:17.06046947Z"
+generated: "2026-12-05T19:01:35.701564885Z"
