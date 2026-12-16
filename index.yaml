@@ -3,10 +3,10 @@ entries:
   pg-bolt-cluster:
   - apiVersion: v2
     appVersion: 0.3.0
-    created: "2026-12-12T14:22:46.891805606Z"
+    created: "2026-12-16T21:55:06.827306252Z"
     description: PostgreSQL cluster with pg_bolt GPU-accelerated analytical SQL extension
       (Standalone or CloudNativePG)
-    digest: 729ebd5202a80aff4da9c5be9905e83315eed0d328540f23a8fdf2a642720417
+    digest: e739d5f2bb4bb30e967e318f034f84d0c798655b33ee85082dd99c7955bebb02
     home: https://github.com/craton-co/pg-bolt
     keywords:
     - postgresql
@@ -27,7 +27,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: 0.2.2
-    created: "2026-12-12T14:22:46.89157353Z"
+    created: "2026-12-16T21:55:06.827002604Z"
     description: PostgreSQL cluster with pg_bolt GPU-accelerated analytical SQL extension
       (Standalone or CloudNativePG)
     digest: 1d7be1045717d522416beebcd9fad2563091a530d825f4f1e0c288c00e8f711b
@@ -51,7 +51,7 @@ entries:
     version: 0.2.2
   - apiVersion: v2
     appVersion: 0.2.0
-    created: "2026-12-12T14:22:46.891348138Z"
+    created: "2026-12-16T21:55:06.826667649Z"
     description: PostgreSQL cluster with pg_bolt GPU-accelerated analytical SQL extension
       (Standalone or CloudNativePG)
     digest: f38669c7764960022270698b1c4d7bb5391ad4533a79b62c65d4dfb7ae997d1f
@@ -73,4 +73,4 @@ entries:
     urls:
     - https://charts.craton.com.ar/pg-bolt-cluster-0.2.0.tgz
     version: 0.2.0
-generated: "2026-12-12T14:22:46.89096849Z"
+generated: "2026-12-16T21:55:06.825943877Z"
